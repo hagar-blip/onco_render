@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+overlay.png
+temp_mask.png
+
+app/ai_models/breast/*.pt
+app/ai_models/breast/*.pth
